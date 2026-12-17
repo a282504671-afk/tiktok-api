@@ -1,6 +1,6 @@
 {
-  "name": "xhs-ks-api",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": { "start": "node index.js" }
+    "private":  true,
+    "description":  "TikTok dedicated parser API built on the bili-parse-v2 foundation",
+    "name":  "tiktok-api",
+    "version":  "1.0.0"
 }
